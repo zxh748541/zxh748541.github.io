@@ -1,14 +1,12 @@
 <div class="guide">
 <header class="lead"><div class="eyebrow"><%- bi("Programming sessions","独立代码课") %></div><h1><%- bi("Guided labs","实验课") %></h1>
-<p><%- bi("Follow the instructor once. Then change one condition and try the variation on your own. Use your class code to open the video and slides.","跟着老师做一遍，再独立完成变式。使用班级码即可观看视频和课件。") %></p></header><div class="playback" role="group"><span><%- bi('Video source','视频线路') %></span>
-<button type="button" data-player="campus"><%- bi('Independent','独立线路') %></button>
-<button type="button" data-player="github">GitHub</button></div>
+<p><%- bi("Follow the instructor once. Then change one condition and try the variation on your own. Use your class code to open the video and slides.","跟着老师做一遍，再独立完成变式。使用班级码即可观看视频和课件。") %></p></header>
 <% for(const x of site.data.course.list.filter(s=>s.key.startsWith('L'))){ const first=x.key==='L1'; %>
 <section class="labsection" id="<%= x.key %>">
 <span class="eyebrow"><%- bi(first?'Lab 1 · After week 3':'Lab 2 · After week 5',first?'实验 1 · 第 3 周后':'实验 2 · 第 5 周后') %></span>
 <h2><%- bi(x.title,x.cnTitle) %></h2>
 <p><%- bi(first?'Two threads add cameras to the same list. Follow each update and look for the moment when one camera disappears.':'When a recorder falls behind, the queue can fill up. Follow a producer and a consumer as they wait for space or a new frame.',first?'两个线程向同一张设备表添加相机。跟着每一次更新，找出那台相机是在哪一步消失的。':'录像速度跟不上时，队列可能会填满。跟着生产者和消费者，看看它们何时等空位，何时等新画面。') %></p>
 <p><b><%- bi("Before you run it","运行前想一想") %></b> · <%- bi(first?'Which changes to the list must happen together?':'What should wake a producer when the queue is full?',first?'修改设备表时，哪些操作需要一起完成？':'队列满了以后，什么事件应该唤醒生产者？') %></p>
-<a class="button" href="https://zxh748541.github.io/os-camera-class/?v=5#g<%= x.key %>"><%- bi("Follow the lab","跟做实验") %></a>
-<a class="secondary" href="https://zxh748541.github.io/os-camera-class/?v=5#o<%= x.key %>"><%- bi("Review the slides","逐页复习") %></a>
+<a class="button" href="https://zxh748541.github.io/os-camera-class/start.html?v=7#g<%= x.key %>"><%- bi("Follow the lab","跟做实验") %></a>
+<a class="secondary" href="https://zxh748541.github.io/os-camera-class/start.html?v=7#o<%= x.key %>"><%- bi("Review the slides","逐页复习") %></a>
 </section><% } %></div>

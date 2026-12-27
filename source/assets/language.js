@@ -6,7 +6,11 @@
  root.lang=chinese?'zh-CN':'en';
  function paint(){
   root.lang=chinese?'zh-CN':'en';
-  renderChoices();
+  for(const anchor of document.querySelectorAll('main a[href^="https://zxh748541.github.io/os-camera-class/"]')){
+   const lesson=new URL(anchor.href);
+   lesson.searchParams.set('ui',chinese?'zh':'en');
+   anchor.href=lesson.href;
+  }
   const btn=document.getElementById('switchLanguage');
   btn.textContent=chinese?'English':'中文';
   btn.setAttribute('aria-label',chinese?'Switch to English':'切换到中文');
@@ -31,26 +35,3 @@
   window.addEventListener('pageshow',e=>{if(e.persisted){chinese=read();paint()}});
  })
 })();
-
-/* Player choices */
-let player='campus';
-try{if(localStorage.getItem('notes.player')==='github')player='github'}catch{}
-function renderChoices(){
- const choice=document.querySelector('.playback');
- if(!choice)return;
- const lang=document.documentElement.lang==='zh-CN'?'zh':'en';
- choice.setAttribute('aria-label',lang==='zh'?'视频线路':'Video source');
- const host=player==='campus'?'https://camera-lab-teaching-notes.humanemuffin10.chatgpt.site':'https://zxh748541.github.io';
- for(const anchor of document.querySelectorAll('main a[href*="/os-camera-class/"]')){
-  const link=new URL(anchor.href);
-  anchor.href=host+'/os-camera-class/?v=6&ui='+lang+link.hash
- }
- for(const button of choice.querySelectorAll('button')){
-  button.setAttribute('aria-pressed',String(button.dataset.player===player));
-  button.onclick=()=>{
-   player=button.dataset.player;
-   try{localStorage.setItem('notes.player',player)}catch{}
-   renderChoices()
-  }
- }
-}

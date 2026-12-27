@@ -89,11 +89,4 @@ html:not([lang="zh-CN"]) .cn,html[lang="zh-CN"] .en{display:none!important}
 :lang(zh-CN) .hero h1{font-size:clamp(2.15rem,4.2vw,3.8rem)}
 @media(max-width:690px){.links{order:3}#switchLanguage{font-size:.92rem;padding:5px 9px}nav{column-gap:4px}}
 
-/* Playback choice */
-.playback{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:15px 0 25px;color:var(--muted)}
-.playback>span{font-size:.94rem;margin-right:6px}
-.playback button{cursor:pointer;background:white;border:1px solid #c0d3ca;border-radius:8px;padding:8px 13px;color:var(--accent);font:inherit;font-weight:600;font-size:.92rem}
-.playback button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
-.playback button:focus-visible,#switchLanguage:focus-visible{outline:3px solid #ed8455;outline-offset:3px}
-.lead:has(+.playback){margin-bottom:20px}
-@media(max-width:440px){.playback>span{width:100%}.playback{gap:6px}}
+#switchLanguage:focus-visible{outline:3px solid #ed8455;outline-offset:3px}
