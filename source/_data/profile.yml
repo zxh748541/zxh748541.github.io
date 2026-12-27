@@ -1,3 +1,6 @@
 displayName: Teaching Notes
 headline: What happens when you press Record?
 intro: I teach operating systems through a camera project. Start with a moment you can picture, then look inside the computer to see how it works.
+cnDisplayName: 教学笔记
+cnHeadline: 按下录像键后，相机里发生了什么？
+cnIntro: 我用一个相机项目来讲操作系统。我们先从熟悉的生活场景出发，再看看电脑是怎样把这些事情做好的。

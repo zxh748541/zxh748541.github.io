@@ -1,11 +1,13 @@
 <article class="article">
-<a href="/" class="back">All notes</a>
-<div class="meta"><span><%= page.topic||'Notes' %></span> <time datetime="<%= date(page.date,'YYYY-MM-DD') %>"><%= date(page.date,'D MMM YYYY') %></time></div>
-<h1><%= page.title %></h1>
-<div class="prose"><%- page.content %></div>
+<a href="/" class="back"><%- bi("All notes","全部笔记") %></a>
+<div class="meta"><span><%- bi(page.topic||'Notes',page.cnTopic) %></span> <time datetime="<%= date(page.date,'YYYY-MM-DD') %>"><%= date(page.date,'D MMM YYYY') %></time></div>
+<h1><%- bi(page.title,page.cnTitle) %></h1>
+<div class="prose"><% if(page.cnBody){ %><div class="en"><%- page.content %></div><div class="cn"><%- bodyCN(page.cnBody) %></div><% } else { %><%- page.content %><% } %></div>
 <% if(page.lesson && /^(?:[sgeo](?:0[1-9]|1[0-3]|L[12])|x00)$/.test(page.lesson)){ %>
-<aside><h2>See it in the camera</h2><p>Open the lesson with your class code. Choose <b>Slides</b> for the presentation or <b>Learn it</b> for a short explanation.</p>
-<a class="button" href="https://zxh748541.github.io/os-camera-class/?v=5#<%= page.lesson %>">Open lesson</a></aside><% } %>
-<div class="related"><h2>More notes</h2>
-<% site.posts.sort('date',-1).filter(p=>p.path!==page.path).limit(3).each(p=>{ %><a href="<%= url_for(p.path) %>"><%= p.title %></a><% }) %>
+<aside><div class="playback" role="group"><span><%- bi('Video source','视频线路') %></span>
+<button type="button" data-player="campus"><%- bi('Independent','独立线路') %></button>
+<button type="button" data-player="github">GitHub</button></div><h2><%- bi("See it in the camera","看看相机里的例子") %></h2><p><%- bi("Open the lesson with your class code. Choose Slides for the presentation or Learn it for a short explanation.","使用班级码进入课堂。选择“课件”查看演示文稿，选择“讲明白”观看短片。") %></p>
+<a class="button" href="https://zxh748541.github.io/os-camera-class/?v=5#<%= page.lesson %>"><%- bi("Open lesson","进入课堂") %></a></aside><% } %>
+<div class="related"><h2><%- bi("More notes","相关阅读") %></h2>
+<% site.posts.sort('date',-1).filter(p=>p.path!==page.path).limit(3).each(p=>{ %><a href="<%= url_for(p.path) %>"><%- bi(p.title,p.cnTitle) %></a><% }) %>
 </div></article>

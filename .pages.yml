@@ -29,6 +29,18 @@ content:
       - name: lesson
         label: Lesson ID (optional, e.g. s03)
         type: string
+      - name: cnTitle
+        label: 中文标题
+        type: string
+      - name: cnTopic
+        label: 中文主题
+        type: string
+      - name: cnSummary
+        label: 中文摘要
+        type: text
+      - name: cnBody
+        label: 中文正文
+        type: rich-text
       - name: body
         label: Post
         type: rich-text
@@ -46,4 +58,13 @@ content:
         type: text
       - name: headline
         label: Headline
+        type: string
+      - name: cnDisplayName
+        label: 中文站名
+        type: string
+      - name: cnIntro
+        label: 中文介绍
+        type: text
+      - name: cnHeadline
+        label: 中文首页标题
         type: string
