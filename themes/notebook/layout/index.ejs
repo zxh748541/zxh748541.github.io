@@ -1,0 +1,22 @@
+<% const who=site.data.profile; %>
+<header class="hero">
+<div><div class="eyebrow">Operating systems</div>
+<h1><%= who.headline || 'What happens when you press Record?' %></h1>
+<p><%= who.intro %></p>
+<a class="button" href="/course/">Explore the course</a><a class="secondary" href="#notes">Read the notes</a>
+</div>
+<img src="/assets/camera.svg" width="620" height="580" fetchpriority="high" alt="A cutaway camera with its processor and memory">
+</header>
+<section id="notes">
+<div class="heading"><h2>Latest notes</h2>
+<label id="searchBox" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l5.5 5.5"/></svg><input id="filter" type="search" placeholder="Search notes" aria-label="Search notes"></label></div>
+<div class="posts">
+<% site.posts.sort('date',-1).each(p=>{ %>
+<a class="entry" href="<%= url_for(p.path) %>">
+<div class="meta"><span><%= p.topic||'Notes' %></span> <time datetime="<%= date(p.date,'YYYY-MM-DD') %>"><%= date(p.date,'D MMM YYYY') %></time></div>
+<h3><%= p.title %></h3><p><%= p.summary || strip_html(p.content).slice(0,115)+'…' %></p></a>
+<% }) %>
+</div>
+<p role="status" id="empty" hidden>No matching notes. Try a topic such as camera or queue.</p>
+</section>
+<script src="/assets/find.js" defer></script>

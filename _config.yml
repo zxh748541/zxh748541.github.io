@@ -1,0 +1,30 @@
+title: Teaching Notes
+description: Short stories about operating systems, a camera project and two guided labs.
+author: Teaching Notes
+language: en
+timezone: Asia/Shanghai
+url: https://zxh748541.github.io
+permalink: notes/:name/
+source_dir: source
+public_dir: public
+post_asset_folder: false
+future: true
+render_drafts: false
+theme: notebook
+highlight:
+  enable: false
+syntax_highlighter: ''
+index_generator:
+  path: ''
+  per_page: 0
+  order_by: -date
+feed:
+  type: atom
+  limit: 30
+  path: atom.xml
+marked:
+  prependRoot: false
+  postAsset: false
+skip_render:
+  - 'uploads/**'
+  - 'uploads/*'

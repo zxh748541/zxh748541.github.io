@@ -1,0 +1,11 @@
+<div class="guide">
+<header class="lead">
+<div class="eyebrow">13 weeks · 2 labs</div><h1>Course guide</h1>
+<p>Choose a week to open its short story. Enter the class code from your instructor. Select <strong>Learn it</strong> for an explanation or <strong>Full videos</strong> for the complete class.</p>
+<p>Choose <strong>Slides</strong> to read or download the presentation. If the video is slow, use <strong>Read text</strong> to keep going.</p>
+<a class="button" href="https://zxh748541.github.io/os-camera-class/?v=5#x00">Watch the overview</a></header>
+<% for(const x of site.data.course.list){const lab=x.key.startsWith('L'); %>
+<a class="lesson <%= lab?'lab':'' %>" href="<%= lab?'/labs/#'+x.key:'https://zxh748541.github.io/os-camera-class/?v=5#'+x.id %>">
+<span><%= lab?'Lab '+x.key.slice(1):'Week '+x.key %></span><div><h2><%= x.title %></h2><p><%= x.question %></p></div></a>
+<% } %>
+</div>

@@ -1,0 +1,94 @@
+{
+  "list": [
+    {
+      "id": "s01",
+      "key": "01",
+      "title": "Processes and Threads",
+      "question": "Why does Stop feel stuck?"
+    },
+    {
+      "id": "s02",
+      "key": "02",
+      "title": "CPU Scheduling",
+      "question": "How long for one ticket?"
+    },
+    {
+      "id": "s03",
+      "key": "03",
+      "title": "Race Conditions and Mutexes",
+      "question": "How many tickets for one seat?"
+    },
+    {
+      "id": "sL1",
+      "key": "L1",
+      "title": "Protecting the Device List",
+      "question": "Where did the camera go?"
+    },
+    {
+      "id": "s04",
+      "key": "04",
+      "title": "Semaphores and Condition Variables",
+      "question": "Does the bell promise you a bun?"
+    },
+    {
+      "id": "s05",
+      "key": "05",
+      "title": "Blocking Queues",
+      "question": "Where can the third drink go?"
+    },
+    {
+      "id": "sL2",
+      "key": "L2",
+      "title": "Producers and Consumers",
+      "question": "Can you still collect parcel seven?"
+    },
+    {
+      "id": "s06",
+      "key": "06",
+      "title": "Frame Processing Pipelines",
+      "question": "Does the second sandwich have to wait?"
+    },
+    {
+      "id": "s07",
+      "key": "07",
+      "title": "Memory and Buffers",
+      "question": "Did you save the drawing?"
+    },
+    {
+      "id": "s08",
+      "key": "08",
+      "title": "The Device Status Table",
+      "question": "Can a goal disappear?"
+    },
+    {
+      "id": "s09",
+      "key": "09",
+      "title": "Five Writers and Three Readers",
+      "question": "Did the bus really stop?"
+    },
+    {
+      "id": "s10",
+      "key": "10",
+      "title": "Devices and Files",
+      "question": "Is the photo safe yet?"
+    },
+    {
+      "id": "s11",
+      "key": "11",
+      "title": "Deadlock and Debugging",
+      "question": "Who can finish a poster first?"
+    },
+    {
+      "id": "s12",
+      "key": "12",
+      "title": "Thread Pools",
+      "question": "Can two people make all six drinks?"
+    },
+    {
+      "id": "s13",
+      "key": "13",
+      "title": "Integration and Review",
+      "question": "Did everyone get lunch?"
+    }
+  ]
+}

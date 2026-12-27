@@ -1,0 +1,49 @@
+media:
+  input: source/uploads
+  output: /uploads
+
+content:
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: source/_posts
+    filename: '{primary}.md'
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Publication date
+        type: date
+        required: true
+        options:
+          time: true
+          format: 'yyyy-MM-dd HH:mm:ss'
+      - name: summary
+        label: Summary
+        type: text
+      - name: topic
+        label: Topic
+        type: string
+      - name: lesson
+        label: Lesson ID (optional, e.g. s03)
+        type: string
+      - name: body
+        label: Post
+        type: rich-text
+
+  - name: profile
+    label: Site profile
+    type: file
+    path: source/_data/profile.yml
+    fields:
+      - name: displayName
+        label: Display name
+        type: string
+      - name: intro
+        label: Introduction
+        type: text
+      - name: headline
+        label: Headline
+        type: string
